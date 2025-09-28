@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "timey-wimey-who",
+	"version": "${version}",
+	"name": "Timey Wimey Who",
+	"description": "Funny Doctor Who Minecraft Mod",
+	"authors": [
+		"CannertheNaner"
+	],
+	"contact": {
+		"homepage": "https://cannerthenaner.com/",
+		"sources": "https://github.com/yeeyee94784/Timey-Wimey-Who"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/timey-wimey-who/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.cannerthenaner.timeywimeywho.TimeyWimeyWho"
+		],
+		"fabric-datagen": [
+			"com.cannerthenaner.timeywimeywho.TimeyWimeyWhoDataGenerator"
+		],
+		"client": [
+			"com.cannerthenaner.timeywimeywho.TimeyWimeyWhoClient"
+		]
+	},
+	"mixins": [
+		"timey-wimey-who.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+
+	}
+}
